@@ -1,0 +1,93 @@
+/* 布局工具类 */
+.flex {
+	display: flex;
+}
+
+.flex-col {
+	display: flex;
+	flex-direction: column;
+}
+
+.flex-row {
+	display: flex;
+	flex-direction: row;
+}
+
+.flex-wrap {
+	flex-wrap: wrap;
+}
+
+.flex-center {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.justify-start {
+	justify-content: flex-start;
+}
+
+.justify-center {
+	justify-content: center;
+}
+
+.justify-end {
+	justify-content: flex-end;
+}
+
+.justify-between {
+	justify-content: space-between;
+}
+
+.justify-around {
+	justify-content: space-around;
+}
+
+.align-start {
+	align-items: flex-start;
+}
+
+.align-center {
+	align-items: center;
+}
+
+.align-end {
+	align-items: flex-end;
+}
+
+.fixed {
+	position: fixed;
+}
+
+/* 页面容器 */
+.page {
+	position: relative;
+	width: 100%;
+	min-height: 100%;
+	padding: 16px;
+	overflow: hidden;
+}
+
+.page-card {
+	padding: 16px;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* 间距 */
+.mt-8 {
+	margin-top: 8px;
+}
+.mt-16 {
+	margin-top: 16px;
+}
+.mb-8 {
+	margin-bottom: 8px;
+}
+.mb-16 {
+	margin-bottom: 16px;
+}
+.p-16 {
+	padding: 16px;
+}
